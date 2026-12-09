@@ -133,7 +133,7 @@ The snippets illustrate the schema distinction, not equivalent versioning strate
 | ------ | ------------- | ------------- | ----- |
 | `actions` | ✅ via `gittools/actions@v3` | ✅ via `gittools/actions@v4` | Auto-selects the correct action version based on the detected spec. |
 | `dotnet` | ✅ | ✅ | Installs `GitVersion.Tool` at the correct major version. |
-| `container` | ✅ image tag `5.12.0` | ✅ image tag `latest` | Runs the official `gittools/gitversion` Docker image. |
+| `container` | ✅ image tag `5.12.0` | ✅ image tag `6.8.2` | Runs the official `gittools/gitversion` Docker image. |
 
 The container source needs a working Docker daemon. The dotnet source installs the requested SDK and GitVersion global tool. No source mode removes the token requirement: version-only execution still looks up an existing GitHub Release.
 

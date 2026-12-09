@@ -25,11 +25,11 @@ GV_MAJOR="${GV_SPEC%%.*}"
 # Map the major version to a concrete Docker image tag.
 # GitVersion 5.x: use the latest known 5.x release (5.12.0); Docker Hub does not
 # publish major-only tags so we use an explicit version tag.
-# GitVersion 6.x: 'latest' always tracks the current 6.x release.
+# GitVersion 6.x: pin the supported major; latest can select an incompatible CLI.
 if [[ "$GV_MAJOR" == "5" ]]; then
     GV_IMAGE_TAG="5.12.0"
 else
-    GV_IMAGE_TAG="latest"
+    GV_IMAGE_TAG="6.8.2"
 fi
 
 echo "Using Docker image: gittools/gitversion:${GV_IMAGE_TAG}"
